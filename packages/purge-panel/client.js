@@ -395,6 +395,14 @@ var panelZh = {
   "scope.internalCount": "\u5185\u90E8\u5B50\u9884\u8BBE {n}",
   "scope.internal": "\u5185\u90E8\u517C\u5BB9",
   "page.readRules": "\u91CD\u65B0\u8BFB\u53D6\u89C4\u5219",
+  "budget.title": "DSH \u539F\u751F\u89C4\u5219\u5BB9\u91CF",
+  "budget.preset": "\u9009\u62E9\u8981\u8C03\u6574\u7684\u9884\u8BBE",
+  "budget.inherit": "\u8DDF\u968F\u9884\u8BBE\uFF08{size}\uFF09",
+  "budget.usage": "\u5DE5\u4F5C\u533A\u5019\u9009\u6587\u4EF6\u5171 {bytes} \u5B57\u8282\uFF0C\u5F53\u524D\u6BCF\u7EC4\u4E0A\u9650 {limit}\u3002",
+  "budget.near": "\u63A5\u8FD1\u4E0A\u9650\u3002\u6587\u4EF6\u540D\u548C\u8BF4\u660E\u6587\u5B57\u4E5F\u5360\u5BB9\u91CF\uFF0C\u90E8\u5206\u89C4\u5219\u53EF\u80FD\u88AB\u622A\u65AD\u3002",
+  "budget.over": "\u5DF2\u8FBE\u4E0A\u9650\u3002DSH \u53EF\u80FD\u622A\u65AD\u6216\u7701\u7565\u90E8\u5206\u9879\u76EE\u89C4\u5219\u3002",
+  "budget.inactive": "\u6240\u9009\u5BB9\u91CF\u5C1A\u672A\u751F\u6548\uFF0C\u8BF7\u5237\u65B0\u6216\u6539\u56DE\u8DDF\u968F\u9884\u8BBE\u3002",
+  "budget.hint": "\u53EA\u8C03\u6574\u672C\u5B9E\u4F8B\u6240\u9009\u9884\u8BBE\u3002\u5168\u5C40\u89C4\u5219\u548C\u9879\u76EE\u89C4\u5219\u5404\u7528\u4E00\u4EFD\u9884\u7B97\u3002\u589E\u5927\u5BB9\u91CF\u4F1A\u5360\u7528\u66F4\u591A\u4E0A\u4E0B\u6587\uFF0C\u4E0D\u6539\u53D8\u4E0B\u65B9\u52FE\u9009\u6587\u4EF6\u7684\u515C\u5E95\u9650\u5236\u3002",
   "page.rulesInfo": "\u8FD9\u91CC\u7BA1\u7406 $DSH_HOME/rules \u4E2D\u7684\u4E2A\u4EBA\u89C4\u5219\u3002Purge \u7684\u5185\u7F6E\u9ED8\u8BA4\u5185\u5BB9\u53EF\u5728\u300C\u63D0\u793A\u8BCD\u300D\u9875\u67E5\u770B\uFF0C\u4E0D\u5360\u7528\u4E2A\u4EBA\u89C4\u5219\u3002",
   "page.selectScope": "\u8981\u6309 Agent \u9009\u62E9\u751F\u6548\u8303\u56F4\uFF0C\u8BF7\u524D\u5F80\u300C\u9884\u8BBE\u300D\u9875\u3002",
   "page.skillError": "\u65E0\u6CD5\u8BFB\u53D6\u6280\u80FD",
@@ -752,8 +760,8 @@ var zh = {
   "tolerance.native": "\u7531 DSH \u7BA1\u7406",
   "tolerance.nativeOff": "DSH \u5DF2\u8BBE\u4E3A Off\uFF0C\u63D2\u4EF6\u6CA1\u6709\u53EF\u8FD8\u539F\u7684\u6863\u4F4D\u3002\u8BF7\u5728 DSH \u4E2D\u8C03\u6574\u3002",
   "tolerance.retry": "\u62D2\u7B54\u81EA\u52A8\u91CD\u8BD5",
-  "tolerance.retryScoped": "\u9ED8\u8BA4\u5173\u95ED\u3002\u5F00\u542F\u65F6\u53EA\u5BF9\u5F53\u524D\u767D\u540D\u5355\u4E2D\u52FE\u9009\u7684\u9884\u8BBE\u751F\u6548\u3002",
-  "tolerance.retryDesc": "\u9ED8\u8BA4\u5173\u95ED\u3002\u5F00\u542F\u540E\uFF0C\u5224\u4E3A\u62D2\u7B54\u7684\u56DE\u590D\u53EF\u80FD\u518D\u6B21\u8BF7\u6C42\u6A21\u578B\u3002",
+  "tolerance.retryScoped": "\u9ED8\u8BA4\u5F00\u542F\u3002\u5F00\u542F\u65F6\u53EA\u5BF9\u5F53\u524D\u767D\u540D\u5355\u4E2D\u52FE\u9009\u7684\u9884\u8BBE\u751F\u6548\u3002",
+  "tolerance.retryDesc": "\u9ED8\u8BA4\u5F00\u542F\u3002\u5F00\u542F\u540E\uFF0C\u5224\u4E3A\u62D2\u7B54\u7684\u56DE\u590D\u53EF\u80FD\u518D\u6B21\u8BF7\u6C42\u6A21\u578B\u3002",
   "tolerance.retryHint": "\u4ECE\u4E0B\u4E00\u56DE\u5408\u751F\u6548\u3002\u989D\u5916\u8BF7\u6C42\u4F1A\u589E\u52A0\u7B49\u5F85\u65F6\u95F4\u548C\u7528\u91CF\u3002\u5DF2\u8BC6\u522B\u7684\u5BA2\u670D\u6587\u6848\u548C\u5F15\u6587\u76F4\u63A5\u4FDD\u7559\u3002\u6B64\u5F00\u5173\u4E0D\u6539\u53D8\u63A8\u7406\u6863\u3002",
   "tolerance.retryOn": "\u5DF2\u5F00\u542F\uFF1A\u62D2\u7B54\u540E\u81EA\u52A8\u91CD\u8BD5",
   "tolerance.retryOff": "\u5DF2\u5173\u95ED\uFF1A\u62D2\u7B54\u540E\u4E0D\u518D\u81EA\u52A8\u91CD\u8BD5",
@@ -1452,6 +1460,14 @@ var panelEn = {
   "scope.internalCount": "Internal presets {n}",
   "scope.internal": "Internal",
   "page.readRules": "Reload rules",
+  "budget.title": "DSH instruction budget",
+  "budget.preset": "Preset to configure",
+  "budget.inherit": "Use preset ({size})",
+  "budget.usage": "Workspace candidates total {bytes} bytes. Current limit per group is {limit}.",
+  "budget.near": "Close to the limit. Headings also count, so some instructions may be truncated.",
+  "budget.over": "Limit reached. DSH may truncate or omit project instructions.",
+  "budget.inactive": "Selected limit is inactive. Refresh or use the preset value.",
+  "budget.hint": "Only this preset in this profile changes. Global and project instructions each get this budget. Larger budgets use more context. The fallback limit for checked files stays unchanged.",
   "page.rulesInfo": "Manage personal rules in $DSH_HOME/rules here. Purge defaults are on the Prompts tab and do not take up personal rule entries.",
   "page.selectScope": "Choose the active Agent presets on the Presets tab.",
   "page.skillError": "Cannot read skills",
@@ -1809,8 +1825,8 @@ var en = {
   "tolerance.native": "Managed by DSH",
   "tolerance.nativeOff": "DSH already defaults to Off. There is no previous level to restore. Change it in DSH.",
   "tolerance.retry": "Refusal retry",
-  "tolerance.retryScoped": "Off by default. Applies only to the presets selected in this allowlist.",
-  "tolerance.retryDesc": "Off by default. When enabled, a reply classified as a refusal may trigger another request.",
+  "tolerance.retryScoped": "On by default. Applies only to the presets selected in this allowlist.",
+  "tolerance.retryDesc": "On by default. When enabled, a reply classified as a refusal may trigger another request.",
   "tolerance.retryHint": "Takes effect next turn. Extra requests can take time and consume tokens. Recognized correspondence and quoted text pass through. This setting leaves reasoning unchanged.",
   "tolerance.retryOn": "Enabled: refusals are retried automatically",
   "tolerance.retryOff": "Disabled: refusals are not retried",
@@ -3317,6 +3333,11 @@ var DRILL_EXACT = /* @__PURE__ */ new Map([
     "Tool search dirs `binDirs` (blank = toolkit + PATH; one per line)"
   ],
   ["\u53EF\u9009\u3002\u4F8B\u5982\uFF1A", "Optional, e.g.: "],
+  ["\u4FDD\u5B58\u540E\u6E05\u9664", "Will be cleared on save"],
+  ["\u5DF2\u8BBE\u7F6E\uFF0C\u7559\u7A7A\u4FDD\u7559", "Already set. Leave blank to keep."],
+  ["\u53D6\u6D88\u6E05\u9664", "Undo clear"],
+  ["\u4FDD\u5B58\u65F6\u6E05\u9664", "Clear on save"],
+  ["\u8BF7\u5230 Purge \u7EF4\u62A4\u9875\u66F4\u65B0", "Update from the Purge maintenance page"],
   [
     "\u5BC6\u94A5\u4E0E VPS\uFF08\u7559\u7A7A\uFF1D\u4E0D\u8986\u76D6\uFF1B\u8FDB\u7A0B\u73AF\u5883\u53D8\u91CF\u4F18\u5148\uFF09",
     "API Keys & VPS (blank = do not override; process env takes precedence)"
@@ -3654,7 +3675,7 @@ var DRILL_EXACT = /* @__PURE__ */ new Map([
   ],
   ["\u68C0\u67E5\u66F4\u65B0\u5931\u8D25", "Update check failed"],
   ["\u68C0\u67E5\u66F4\u65B0", "Check Update"],
-  ["\u91CD\u65B0\u68C0\u67E5 npm \u4E0A\u7684\u6700\u65B0\u7248\u672C", "Recheck latest version on npm"],
+  ["\u91CD\u65B0\u68C0\u67E5\u6B63\u5F0F\u53D1\u884C\u7248", "Recheck the latest release"],
   ["\u66F4\u65B0 RedTeam \u6A21\u5F0F", "Update Lab Mode"],
   ["\u5F53\u524D\u7248\u672C", "Current Version"],
   ["\u6700\u65B0\u7248\u672C", "Latest Version"],
@@ -3663,10 +3684,6 @@ var DRILL_EXACT = /* @__PURE__ */ new Map([
   ["\u5305\u5B89\u88C5\uFF08", "Package install ("],
   ["\u5B89\u88C5\u4F4D\u7F6E", "Install Path"],
   ["\u73B0\u5728\u4E0D\u80FD\u66F4\u65B0\uFF1A", "Cannot update now: "],
-  [
-    "\u66F4\u65B0\u8FC7\u7A0B\uFF1A\u5B89\u88C5\u65B0\u7248\u672C \u2192 \u81EA\u52A8\u91CD\u542F\u5F53\u524D\u5BBF\u4E3B\uFF08\u5B98\u65B9 exe / \u793E\u533A\u7248 / dsh web\uFF1B\u5F53\u524D\u9875\u9762\u4F1A\u65AD\u5F00\uFF0C\u7EA6 5\u201310 \u79D2\u540E\u81EA\u52A8\u5237\u65B0\uFF09\u3002\u91CD\u542F\u524D\u4F1A\u68C0\u67E5\u6709\u6CA1\u6709\u667A\u80FD\u4F53\u5728\u8DD1\uFF0C\u6709\u5C31\u62E6\u4F4F\u4E0D\u52A8\u3002",
-    "Update flow: install new version \u2192 restart host automatically (page disconnects and reloads in ~5\u201310s). Blocked if any agent is currently running."
-  ],
   ["\u5173\u95ED", "Close"],
   ["\u5F00\u53D1\u6001\u5B89\u88C5\u8BF7\u7528\u4ED3\u5E93\u6D41\u7A0B\u5347\u7EA7", "Update development installs via Git"],
   ["\u5148\u89E3\u51B3\u4E0A\u9762\u7684\u963B\u585E\u9879", "Resolve the blocking issues above first"],
@@ -4166,8 +4183,8 @@ ${rest}`],
     ).replace(/\n安装方式：包安装/g, "\nInstall mode: Package install").replace(/\n检查失败：/g, "\nCheck failed: ")
   ],
   [
-    /^发现新版本 ([^：]+)：点击查看并一键更新（会重启当前宿主）$/,
-    (_, v) => `New version ${v} available: click to inspect and update (restarts host)`
+    /^发现新版本 ([^：]+)，点击查看详情$/,
+    (_, v) => `New version ${v} available. Click for details.`
   ],
   [/^有新版本 v(.+)$/, (_, v) => `New v${v}`],
   [
@@ -10088,6 +10105,7 @@ var __dshPurgeDrill = (() => {
         binDirs: String(draft.binDirsText || "").split(/\r?\n/).map((x) => x.trim()).filter(Boolean),
         tools: draft.tools,
         env: draft.env,
+        clearEnv: draft.clearEnv,
         notes: draft.notes,
         envAdaptConfigured: true,
         envAdaptSkip: false
@@ -10145,10 +10163,12 @@ var __dshPurgeDrill = (() => {
         tools: Object.assign({}, d.tools, { [id]: value })
       }) : d
     );
-    const setEnv = (key, value) => setDraft(
-      (d) => d ? Object.assign({}, d, {
-        env: Object.assign({}, d.env, { [key]: value })
-      }) : d
+    const setEnv = (key, value, clear = false) => setDraft(
+      (d) => d ? {
+        ...d,
+        env: { ...d.env, [key]: value },
+        clearEnv: { ...d.clearEnv, [key]: clear }
+      } : d
     );
     const runtime = data && data.runtime || {};
     const adapt = data && data.adapt || {};
@@ -10412,11 +10432,22 @@ var __dshPurgeDrill = (() => {
                       width: "100%",
                       marginTop: 4
                     },
-                    type: k === "FOFA_KEY" ? "password" : "text",
-                    placeholder: k === "REDTEAM_VPS_KEY" ? "\u7559\u7A7A\uFF1B\u9700\u8981\u65F6\u586B\u79C1\u94A5\u7EDD\u5BF9\u8DEF\u5F84" : k === "REDTEAM_VPS_HOST" ? "\u7559\u7A7A\uFF1B\u9700\u8981\u65F6\u586B user@host" : "\u7559\u7A7A\uFF1B\u6D4B\u7ED8\u65F6\u518D\u586B",
+                    type: k === "REDTEAM_VPS_HOST" ? "text" : "password",
+                    autoComplete: "off",
+                    placeholder: draft.clearEnv?.[k] ? "\u4FDD\u5B58\u540E\u6E05\u9664" : data?.envConfigured?.[k] ? "\u5DF2\u8BBE\u7F6E\uFF0C\u7559\u7A7A\u4FDD\u7559" : k === "REDTEAM_VPS_HOST" ? "user@host" : "\uFF08\u53EF\u9009\uFF09",
                     value: draft.env && draft.env[k] || "",
                     onChange: (e) => setEnv(k, e.target.value)
-                  })
+                  }),
+                  data?.envConfigured?.[k] ? h2(
+                    "button",
+                    {
+                      type: "button",
+                      className: "rt-btn",
+                      disabled: busy,
+                      onClick: () => setEnv(k, "", !draft.clearEnv?.[k])
+                    },
+                    draft.clearEnv?.[k] ? "\u53D6\u6D88\u6E05\u9664" : "\u4FDD\u5B58\u65F6\u6E05\u9664"
+                  ) : null
                 )
               )
             )
@@ -12228,24 +12259,7 @@ var __dshPurgeDrill = (() => {
     const [err, setErr] = import_react2.default.useState(null);
     const [busy, setBusy] = import_react2.default.useState(false);
     const [open, setOpen] = import_react2.default.useState(false);
-    const [msg, setMsg] = import_react2.default.useState(null);
-    const [countdown, setCountdown] = import_react2.default.useState(0);
-    const countdownRef = import_react2.default.useRef(null);
-    const clearCountdown = import_react2.default.useCallback(() => {
-      if (countdownRef.current) {
-        try {
-          clearInterval(countdownRef.current);
-        } catch {
-        }
-      }
-      countdownRef.current = null;
-    }, []);
-    import_react2.default.useEffect(() => () => clearCountdown(), [clearCountdown]);
-    const closeModal = import_react2.default.useCallback(() => {
-      clearCountdown();
-      setCountdown(0);
-      setOpen(false);
-    }, [clearCountdown]);
+    const closeModal = () => setOpen(false);
     const check = (silent) => {
       if (!silent) setBusy(true);
       api({ op: "updateCheck" }).then(
@@ -12281,41 +12295,6 @@ var __dshPurgeDrill = (() => {
     import_react2.default.useEffect(() => {
       check(true);
     }, []);
-    const apply2 = () => {
-      setBusy(true);
-      setMsg(null);
-      api({
-        op: "updateApply",
-        target: info && info.latest || void 0
-      }).then(
-        (r) => {
-          setBusy(false);
-          if (!r || r.ok === false) {
-            setMsg({ err: r && r.error || "\u66F4\u65B0\u5931\u8D25" });
-            return;
-          }
-          setMsg({
-            ok: "\u5DF2\u5B89\u88C5 " + (r.installed || "") + "\uFF0C\u6B63\u5728\u91CD\u542F\u5F53\u524D\u5BBF\u4E3B\u2026"
-          });
-          setCountdown(6);
-          clearCountdown();
-          countdownRef.current = setInterval(() => {
-            setCountdown((n) => {
-              if (n <= 1) {
-                clearCountdown();
-                window.location.reload();
-                return 0;
-              }
-              return n - 1;
-            });
-          }, 1e3);
-        },
-        (e) => {
-          setBusy(false);
-          setMsg({ err: String(e && e.message || e) });
-        }
-      );
-    };
     const current = info && info.current ? info.current : info && info.plugin ? info.plugin.version : null;
     const latest = info && info.latest ? info.latest : null;
     const hasNew = !!(info && info.updateAvailable);
@@ -12340,9 +12319,8 @@ var __dshPurgeDrill = (() => {
           disabled: busy,
           onClick: () => {
             setOpen(true);
-            setMsg(null);
           },
-          title: "\u53D1\u73B0\u65B0\u7248\u672C " + latest + "\uFF1A\u70B9\u51FB\u67E5\u770B\u5E76\u4E00\u952E\u66F4\u65B0\uFF08\u4F1A\u91CD\u542F\u5F53\u524D\u5BBF\u4E3B\uFF09"
+          title: "\u53D1\u73B0\u65B0\u7248\u672C " + latest + "\uFF0C\u70B9\u51FB\u67E5\u770B\u8BE6\u60C5"
         },
         busy ? "\u68C0\u67E5\u4E2D\u2026" : "\u6709\u65B0\u7248\u672C v" + latest
       ) : h2(
@@ -12351,7 +12329,7 @@ var __dshPurgeDrill = (() => {
           className: "rt-btn",
           disabled: busy,
           onClick: () => check(false),
-          title: "\u91CD\u65B0\u68C0\u67E5 npm \u4E0A\u7684\u6700\u65B0\u7248\u672C"
+          title: "\u91CD\u65B0\u68C0\u67E5\u6B63\u5F0F\u53D1\u884C\u7248"
         },
         busy ? "\u68C0\u67E5\u4E2D\u2026" : "\u68C0\u67E5\u66F4\u65B0"
       ),
@@ -12423,44 +12401,9 @@ var __dshPurgeDrill = (() => {
                 margin: "8px 0"
               }
             },
-            "\u66F4\u65B0\u8FC7\u7A0B\uFF1A\u5B89\u88C5\u65B0\u7248\u672C \u2192 \u81EA\u52A8\u91CD\u542F\u5F53\u524D\u5BBF\u4E3B\uFF08\u5B98\u65B9 exe / \u793E\u533A\u7248 / dsh web\uFF1B\u5F53\u524D\u9875\u9762\u4F1A\u65AD\u5F00\uFF0C\u7EA6 5\u201310 \u79D2\u540E\u81EA\u52A8\u5237\u65B0\uFF09\u3002\u91CD\u542F\u524D\u4F1A\u68C0\u67E5\u6709\u6CA1\u6709\u667A\u80FD\u4F53\u5728\u8DD1\uFF0C\u6709\u5C31\u62E6\u4F4F\u4E0D\u52A8\u3002"
+            "\u8BF7\u5230 Purge \u7EF4\u62A4\u9875\u66F4\u65B0"
           ),
-          msg ? h2(
-            "div",
-            { className: msg.err ? "rt-err" : "rt-foot" },
-            msg.err || msg.ok
-          ) : null,
-          countdown > 0 ? h2(
-            "div",
-            { className: "rt-foot" },
-            "\u5BBF\u4E3B\u6B63\u5728\u91CD\u542F\uFF0C" + countdown + " \u79D2\u540E\u81EA\u52A8\u5237\u65B0\u9875\u9762\u2026"
-          ) : null,
-          h2(
-            "div",
-            {
-              style: {
-                display: "flex",
-                gap: 8,
-                justifyContent: "flex-end",
-                marginTop: 10
-              }
-            },
-            h2(
-              "button",
-              { className: "rt-btn", onClick: closeModal },
-              "\u5173\u95ED"
-            ),
-            h2(
-              "button",
-              {
-                className: "rt-btn rt-btn-primary",
-                disabled: busy || blockers.length > 0 || mode === "dev",
-                title: mode === "dev" ? "\u5F00\u53D1\u6001\u5B89\u88C5\u8BF7\u7528\u4ED3\u5E93\u6D41\u7A0B\u5347\u7EA7" : blockers.length ? "\u5148\u89E3\u51B3\u4E0A\u9762\u7684\u963B\u585E\u9879" : "\u5B89\u88C5\u5E76\u91CD\u542F",
-                onClick: apply2
-              },
-              busy ? "\u66F4\u65B0\u4E2D\u2026" : "\u4E00\u952E\u66F4\u65B0\u5E76\u91CD\u542F"
-            )
-          )
+          h2("button", { className: "rt-btn", onClick: closeModal }, "\u5173\u95ED")
         )
       ) : null
     );
@@ -17371,6 +17314,80 @@ function ruleLabel(r) {
   if (r.name !== r.id) return r.name + " (" + r.id + ")";
   return r.id;
 }
+function WorkspaceBudget({ budget, files, busy, save }) {
+  const t = useT();
+  const [id, select] = useState("");
+  const { presets, choices, instance } = budget;
+  const row = presets.find((p) => p.id === id) || presets.find((p) => p.isDefault) || presets[0];
+  if (!row) return null;
+  const total = files.reduce((sum, file) => sum + (file.size || 0), 0);
+  const size = (bytes) => Number.isInteger(bytes / 1024) ? bytes / 1024 + " KiB" : bytes + " B";
+  const warning = row.effective !== (row.selected || row.native) ? "budget.inactive" : total >= row.effective ? "budget.over" : total >= row.effective * 0.95 ? "budget.near" : "";
+  return h(
+    "div",
+    { className: "dshpp-block" },
+    h(
+      "div",
+      { className: "dshpp-block-head" },
+      h("h4", null, t("budget.title"))
+    ),
+    h(
+      "div",
+      { className: "dshpp-policy-row", style: { flexWrap: "wrap" } },
+      h(
+        "select",
+        {
+          className: "dshpp-field",
+          "aria-label": t("budget.preset"),
+          style: { flex: "1 1 9rem", minWidth: 0 },
+          disabled: busy,
+          value: row.id,
+          onChange: (e) => select(e.target.value)
+        },
+        presets.map(
+          (p) => h(
+            "option",
+            { key: p.id, value: p.id },
+            p.name === p.id ? p.id : p.name + " (" + p.id + ")"
+          )
+        )
+      ),
+      h(
+        "select",
+        {
+          className: "dshpp-field",
+          "aria-label": t("budget.title"),
+          style: { flex: "1 1 10rem", minWidth: 0 },
+          disabled: busy,
+          value: row.selected,
+          onChange: (e) => save("set-budget", {
+            instance,
+            id: row.id,
+            native: row.native,
+            previous: row.selected,
+            bytes: Number(e.target.value)
+          })
+        },
+        h(
+          "option",
+          { value: 0 },
+          t("budget.inherit", { size: size(row.native) })
+        ),
+        choices.map((n) => h("option", { key: n, value: n }, size(n)))
+      )
+    ),
+    h(
+      "p",
+      { className: "dshpp-block-hint" },
+      t("budget.usage", {
+        bytes: total.toLocaleString(),
+        limit: size(row.effective)
+      })
+    ),
+    warning ? h("p", { role: "status", className: "dshpp-notice is-bad" }, t(warning)) : null,
+    h("p", { className: "dshpp-block-hint" }, t("budget.hint"))
+  );
+}
 function RulesSection({ namespace } = {}) {
   const t = useT();
   const cwd = useCurrentCwd(namespace);
@@ -17423,6 +17440,7 @@ function RulesSection({ namespace } = {}) {
   }, [loadStatus]);
   const doPost = useCallback(
     (action, payload, after) => {
+      const ticket = statusTicket.current;
       setBusy(true);
       setNotice({ kind: "idle", text: "" });
       rulesApi(action, payload).then((d) => {
@@ -17430,7 +17448,7 @@ function RulesSection({ namespace } = {}) {
           setNotice({ kind: "ok", text: t("ok.done") });
           if (action === "save" || action === "activate")
             warnNeedPrompt(d, t);
-          loadStatus();
+          if (ticket === statusTicket.current) loadStatus();
           if (after) after();
         } else {
           warnNeedPrompt(d, t);
@@ -17444,7 +17462,11 @@ function RulesSection({ namespace } = {}) {
           kind: "error",
           text: t("err.action", { error: e.message })
         })
-      ).finally(() => setBusy(false));
+      ).finally(() => {
+        if (action === "set-budget" && ticket === statusTicket.current)
+          loadStatus();
+        setBusy(false);
+      });
     },
     [loadStatus, t]
   );
@@ -17615,6 +17637,13 @@ function RulesSection({ namespace } = {}) {
       ),
       h("p", { className: "dshpp-block-hint" }, t("policy.hint"))
     ),
+    st?.budget?.presets?.length ? h(WorkspaceBudget, {
+      key: st.budget.instance,
+      budget: st.budget,
+      files: cwdCandidates,
+      busy,
+      save: doPost
+    }) : null,
     h(
       "div",
       { className: "dshpp-block" },
@@ -19303,11 +19332,17 @@ function LayoutNotice({ info }) {
       detail
     );
   }
+  const settled = !failure && (phase === "complete" || phase === "already_unsealed");
   return h(
     "details",
     { className: "dshpp-layout-details" },
     h("summary", null, t("page.unpacked")),
-    h("p", { className: "dshpp-note" }, note, diskNote, handoff, detail)
+    h(
+      "p",
+      { className: "dshpp-note" },
+      note,
+      settled ? null : [handoff, detail]
+    )
   );
 }
 function VersionNotice({ info }) {
